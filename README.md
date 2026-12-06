@@ -275,6 +275,18 @@ Install the skill with the [GitHub CLI](https://cli.github.com/):
 gh skill install nextlevelbuilder/ui-ux-pro-max-skill .claude/skills/ui-ux-pro-max
 ```
 
+### Using the skills CLI (any agent)
+
+Install with the [`skills`](https://github.com/vercel-labs/skills) CLI (Node.js 22+). It installs into Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot, Windsurf and the other agents it supports:
+
+```bash
+npx skills add nextlevelbuilder/ui-ux-pro-max-skill --skill ui-ux-pro-max          # choose agents interactively
+npx skills add nextlevelbuilder/ui-ux-pro-max-skill --skill ui-ux-pro-max -a claude-code -y
+npx skills add nextlevelbuilder/ui-ux-pro-max-skill --skill '*'                    # also brand, design, design-system, slides, ui-styling, banner-design
+```
+
+The skill runs its search scripts with Python 3 from the installed skill directory, so no further setup is needed.
+
 ### Using CLI (Recommended)
 
 ```bash
